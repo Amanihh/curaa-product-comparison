@@ -1,0 +1,302 @@
+{
+  "brand": "CÜRAA by YFL Home (Chef Sanjyot Keer)",
+  "source": "Amazon.in product listings + Amazon review summaries, cross-checked with pricehistory.app tracker where cited",
+  "extracted_on": "2026-08-02",
+  "product_count": 14,
+  "data_limitations": [
+    "Amazon.in disallows automated page fetching (robots.txt); every field below comes from search-result snippets and a third-party price-history tracker, not a direct scrape of the live page. Treat prices/ratings as point-in-time and re-check before using for pricing decisions.",
+    "No 'margin_pct' field is included — profit margin is internal cost data, never published on a public Amazon listing. Add your own cost basis separately if you want a margin column.",
+    "'origin' (manufacturing location) and 'certs' (BIS/CE/ISO) are marked 'Not disclosed on listing' wherever the Amazon bullet points didn't explicitly state them — this was not assumed or filled in.",
+    "3 ASINs (ChopLab Neo, ChopLab Pro, Grill Neo) were confirmed as real current listings via search but the exact ASIN/URL wasn't captured in the snippets returned — worth a direct Amazon search to pin down before using in outreach or reporting.",
+    "review_snippets are paraphrased summaries of sentiment (often drawn from Amazon's own AI-generated 'Customers say' section), not verbatim quotes.",
+    "The CÜRAA D2C store (yflhome.myshopify.com) lists 142 SKUs total, but most are spare parts, bundles/combos, and freebies. Several additional core products exist there — Cüraa AroMix, Hand Mixer, IndiePro Induction Cooktop (2100W), Kitchen Scale, and an 'Eclipse Collection' ceramic dinnerware line (plates, mugs) — but I could not confirm standalone Amazon.in listings for these in this pass. Flagging them in case you want them chased down and added."
+  ],
+  "products": [
+    {
+      "id": "cu_am_kt1",
+      "name": "Cüraa Retro Electric Kettle 1.8L (Beige)",
+      "brand": "CÜRAA by YFL Home",
+      "cat": "kettle",
+      "asin": "B0DN6M98SF",
+      "url": "https://www.amazon.in/dp/B0DN6M98SF",
+      "power_raw": "2000W",
+      "capacity_raw": "1.8 L",
+      "warranty_raw": "2 yr",
+      "features": "Auto shut-off, dry-boil protection, detachable lid, cool-touch handle, 360-degree rotating base, retro design",
+      "certs": "Not stated on listing",
+      "origin": "Not disclosed on listing",
+      "review_snippets": [
+        "several buyers call build and finish premium for the price",
+        "most reviewers say it heats up quickly",
+        "auto shut-off called out as reliable by multiple reviewers",
+        "one reviewer wanted more clarity on the separate heating coil design"
+      ],
+      "notes": "Also sold in a Green colourway under a separate listing (B0DN6KNBS2), same specs."
+    },
+    {
+      "id": "cu_am_kt2",
+      "name": "Cüraa Retro Electric Kettle 1.8L (Green)",
+      "brand": "CÜRAA by YFL Home",
+      "cat": "kettle",
+      "asin": "B0DN6KNBS2",
+      "url": "https://www.amazon.in/dp/B0DN6KNBS2",
+      "power_raw": "2000W",
+      "capacity_raw": "1.8 L",
+      "warranty_raw": "2 yr",
+      "features": "Auto shut-off, dry-boil protection, detachable lid, cool-touch handle, 360-degree rotating base, retro design",
+      "certs": "Not stated on listing",
+      "origin": "Not disclosed on listing",
+      "review_snippets": [
+        "reviewers again flag fast heating as a strength",
+        "auto shut-off dependability repeated as a plus point"
+      ],
+      "notes": "Colour variant of the Beige kettle above; separate ASIN/listing/reviews on Amazon."
+    },
+    {
+      "id": "cu_am_bl1",
+      "name": "CÜRAA BlendLab 400W Bullet Blender/Mixer Grinder (Black, 2-speed)",
+      "brand": "CÜRAA",
+      "cat": "blender",
+      "asin": "not captured (found via search, ASIN not confirmed)",
+      "url": "https://www.amazon.in/s?k=CURAA+BlendLab+400W+Black",
+      "power_raw": "400W",
+      "capacity_raw": "Stainless steel jar (dry+wet grinding)",
+      "warranty_raw": "2 yr",
+      "features": "2-speed control + pulse mode, dry & wet grinding, 100% copper motor, stainless steel jar",
+      "certs": "Not stated on listing",
+      "origin": "Not disclosed on listing",
+      "price_signal": {
+        "current_price_inr": 3399,
+        "mrp_inr": null,
+        "lowest_seen_inr": 2547,
+        "avg_seen_inr": 3145,
+        "highest_seen_inr": 3666,
+        "source": "pricehistory.app tracker",
+        "as_of": "2026-08-02"
+      },
+      "rating_signal": {
+        "rating_out_of_10": 7.8,
+        "rating_out_of_5_equiv": 3.9,
+        "rating_count": 127,
+        "source": "pricehistory.app tracker"
+      },
+      "review_snippets": [
+        "reviewers repeatedly praise strong motor power for grinding",
+        "several call it good value at this price point"
+      ]
+    },
+    {
+      "id": "cu_am_bl2",
+      "name": "CÜRAA BlendLab Mixer Grinder (Red) – 3 jars incl. exclusive stainless-steel jar",
+      "brand": "CÜRAA",
+      "cat": "blender",
+      "asin": "B0F83RKHMM",
+      "url": "https://www.amazon.in/dp/B0F83RKHMM",
+      "power_raw": "Not stated in listing text found (marketed as India's first bullet blender with an SS jar)",
+      "capacity_raw": "700ml + 300ml plastic jars + 300ml stainless-steel jar",
+      "warranty_raw": "2 yr",
+      "features": "100% copper motor, dual blade-lid system (dedicated dry grinder + wet blender), odour-proof rust-resistant SS jar",
+      "certs": "Not stated on listing",
+      "origin": "Not disclosed on listing",
+      "price_signal": {
+        "current_price_inr": 3399,
+        "mrp_inr": 5999,
+        "lowest_seen_inr": 2547,
+        "avg_seen_inr": 3205,
+        "highest_seen_inr": 5899,
+        "source": "pricehistory.app tracker",
+        "as_of": "2026-08-02"
+      },
+      "rating_signal": {
+        "rating_out_of_10": 7.8,
+        "rating_out_of_5_equiv": 3.9,
+        "rating_count": 290,
+        "source": "pricehistory.app tracker"
+      },
+      "review_snippets": [
+        "19 reviewers specifically called out motor power as strong with no negatives on that point",
+        "14 reviewers liked the compact footprint, with a couple wanting bigger jars",
+        "one reviewer summarized it as compact, stylish and efficient for daily tasks"
+      ]
+    },
+    {
+      "id": "cu_am_bl3",
+      "name": "YFL Home BlendLab Pro 2.0 Mixer Grinder 1200W (Red)",
+      "brand": "CÜRAA by YFL Home",
+      "cat": "blender",
+      "asin": "B0DHKWF95W",
+      "url": "https://www.amazon.in/dp/B0DHKWF95W",
+      "power_raw": "1200W",
+      "capacity_raw": "2 unbreakable Tritan jars: 700ml + 1000ml",
+      "warranty_raw": "2 yr",
+      "features": "100% copper motor, 3 preset modes (Smart Blend/Power Blend/Pulse), laser-cut 6-leaf SS blades, auto shut-off, vacuum base",
+      "certs": "Not stated on listing",
+      "origin": "Not disclosed on listing",
+      "review_snippets": [
+        "reviewers describe the 1200W motor as powerful, with one saying it grinds anything in under a minute",
+        "preset modes called out as an easy-to-use feature",
+        "reviewers consider it worth the price"
+      ]
+    },
+    {
+      "id": "cu_am_bl4",
+      "name": "YFL Home BlendLab Pro 2.0 Mixer Grinder 1200W (Grey)",
+      "brand": "CÜRAA by YFL Home",
+      "cat": "blender",
+      "asin": "B0DHKRP9VW",
+      "url": "https://www.amazon.in/dp/B0DHKRP9VW",
+      "power_raw": "1200W",
+      "capacity_raw": "2 unbreakable Tritan jars: 700ml + 1000ml",
+      "warranty_raw": "2 yr",
+      "features": "100% copper motor, digital panel with 3 blend modes, laser-cut SS blades, leak-proof storage + sipper lids",
+      "certs": "Not stated on listing",
+      "origin": "Not disclosed on listing",
+      "price_signal": {
+        "current_price_inr": 5999,
+        "mrp_inr": null,
+        "lowest_seen_inr": 4887,
+        "avg_seen_inr": 5596,
+        "highest_seen_inr": 8999,
+        "current_offer_inr": 5699,
+        "source": "pricehistory.app tracker",
+        "as_of": "2026-08-02"
+      },
+      "rating_signal": {
+        "rating_out_of_10": 8.4,
+        "rating_out_of_5_equiv": 4.2,
+        "rating_count": 397,
+        "source": "pricehistory.app tracker"
+      },
+      "review_snippets": [
+        "this is the highest-rated CÜRAA product found in this pass",
+        "reviewers highlight the two-jar design as versatile for daily tasks"
+      ]
+    },
+    {
+      "id": "cu_am_ch1",
+      "name": "CÜRAA ChopLab Lite Manual Vegetable Chopper 650ml (Red)",
+      "brand": "CÜRAA by YFL Home",
+      "cat": "chopper",
+      "asin": "B0FCSN3CJZ",
+      "url": "https://www.amazon.in/dp/B0FCSN3CJZ",
+      "power_raw": "Manual (pull-string), no electric motor",
+      "capacity_raw": "650 ml",
+      "warranty_raw": "Not stated on listing",
+      "features": "3-plane high-precision stainless steel blades, detachable/washable blades, pull-string operation, claimed 24x faster than knife chopping",
+      "certs": "Not stated on listing",
+      "origin": "Not disclosed on listing",
+      "review_snippets": [
+        "buyers describe it as easy to use and effective for everyday chopping"
+      ]
+    },
+    {
+      "id": "cu_am_ch2",
+      "name": "CÜRAA ChopLab Neo USB Vegetable Chopper 250ml (Beige)",
+      "brand": "CÜRAA by YFL Home",
+      "cat": "chopper",
+      "asin": "not captured (confirmed real listing, ASIN not verified)",
+      "url": "https://www.amazon.in/s?k=CURAA+ChopLab+Neo+USB",
+      "power_raw": "USB rechargeable (electric)",
+      "capacity_raw": "250 ml",
+      "warranty_raw": "Not stated on listing",
+      "features": "Compact USB-rechargeable electric chopper, smaller-batch format vs. ChopLab Lite/Pro",
+      "certs": "Not stated on listing",
+      "origin": "Not disclosed on listing",
+      "review_snippets": []
+    },
+    {
+      "id": "cu_am_ch3",
+      "name": "CÜRAA ChopLab Pro Electric Vegetable Chopper 900ml (Black)",
+      "brand": "CÜRAA by YFL Home",
+      "cat": "chopper",
+      "asin": "not captured (confirmed real listing, ASIN not verified)",
+      "url": "https://www.amazon.in/s?k=CURAA+ChopLab+Pro",
+      "power_raw": "300W copper motor",
+      "capacity_raw": "900 ml",
+      "warranty_raw": "2 yr",
+      "features": "2 speed modes, 4 stainless steel blades",
+      "certs": "Not stated on listing",
+      "origin": "Not disclosed on listing",
+      "review_snippets": []
+    },
+    {
+      "id": "cu_am_mf1",
+      "name": "CÜRAA Milk Frother for Coffee (Rechargeable, 3-speed)",
+      "brand": "CÜRAA by YFL Home",
+      "cat": "coffee_accessory",
+      "asin": "B0DZXNHGT5",
+      "url": "https://www.amazon.in/dp/B0DZXNHGT5",
+      "power_raw": "USB-C rechargeable, 1500 mAh battery, ~60 min runtime",
+      "capacity_raw": "Handheld (no fixed volume)",
+      "warranty_raw": "Not stated on listing",
+      "features": "3 speeds, balloon + spring whisk attachments, premium charging stand included",
+      "certs": "Not stated on listing",
+      "origin": "Not disclosed on listing",
+      "review_snippets": [
+        "most reviewers call quality good and frothing fast",
+        "battery longevity gets mixed feedback — some say it lasts, others report early failure",
+        "a minority report reliability issues out of the box"
+      ]
+    },
+    {
+      "id": "cu_am_pg1",
+      "name": "CÜRAA Electric Pepper Grinder (Rechargeable, Adjustable Coarseness)",
+      "brand": "CÜRAA by YFL Home",
+      "cat": "kitchen_tool",
+      "asin": "B0F8NT1QHB",
+      "url": "https://www.amazon.in/dp/B0F8NT1QHB",
+      "power_raw": "USB-C rechargeable, ~2 hr full charge, up to 15 min continuous grinding",
+      "capacity_raw": "Handheld",
+      "warranty_raw": "Not stated on listing",
+      "features": "6-level adjustable coarseness dial, tilt-to-grind one-hand operation, built-in LED",
+      "certs": "Not stated on listing",
+      "origin": "Not disclosed on listing",
+      "review_snippets": []
+    },
+    {
+      "id": "cu_am_sd1",
+      "name": "CÜRAA Stainless Steel Masala Dani (7 x 100ml containers + spoon)",
+      "brand": "CÜRAA by YFL Home",
+      "cat": "kitchen_storage",
+      "asin": "B0G3ZFDKFT",
+      "url": "https://www.amazon.in/dp/B0G3ZFDKFT",
+      "power_raw": "N/A",
+      "capacity_raw": "7 detachable containers, 100 ml each",
+      "warranty_raw": "Not applicable (non-electric)",
+      "features": "Food-safe steel, detachable containers, gift packaging",
+      "certs": "Not stated on listing",
+      "origin": "Not disclosed on listing",
+      "review_snippets": []
+    },
+    {
+      "id": "cu_am_sd2",
+      "name": "CÜRAA Acacia Wood Masala Dani (7 x 120ml containers + spoon)",
+      "brand": "CÜRAA by YFL Home",
+      "cat": "kitchen_storage",
+      "asin": "B0F3D155YQ",
+      "url": "https://www.amazon.in/dp/B0F3D155YQ",
+      "power_raw": "N/A",
+      "capacity_raw": "7 detachable containers, 120 ml each",
+      "warranty_raw": "Not applicable (non-electric)",
+      "features": "Handcrafted acacia wood, not airtight (best for dry ingredients), gift packaging",
+      "certs": "Not stated on listing",
+      "origin": "Not disclosed on listing",
+      "review_snippets": []
+    },
+    {
+      "id": "cu_am_sw1",
+      "name": "CÜRAA Grill Neo Electric Sandwich Griller & Toaster (2-slice, 1000W)",
+      "brand": "CÜRAA by YFL Home",
+      "cat": "sandwich_maker",
+      "asin": "not captured (confirmed real listing, ASIN not verified)",
+      "url": "https://www.amazon.in/s?k=CURAA+Grill+Neo",
+      "power_raw": "1000W",
+      "capacity_raw": "2-slice",
+      "warranty_raw": "2 yr",
+      "features": "Non-stick plates",
+      "certs": "Not stated on listing",
+      "origin": "Not disclosed on listing",
+      "review_snippets": []
+    }
+  ]
+}
